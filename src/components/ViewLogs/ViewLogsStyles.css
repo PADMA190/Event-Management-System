@@ -1,0 +1,49 @@
+.logs-modal {
+    max-height: 80vh;
+    overflow-y: auto;
+}
+
+.log-card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.07);
+}
+
+.log-time {
+    font-weight: 600;
+    color: #6a5acd;
+    margin-bottom: 8px;
+}
+
+.log-change {
+    font-size: 14px;
+    color: #333;
+    line-height: 1.5;
+}
+
+.log-change .old {
+    color: #b22222;
+    font-weight: 500;
+}
+
+.log-change .new {
+    color: #228b22;
+    font-weight: 500;
+}
+
+.no-history {
+    text-align: center;
+    color: #777;
+    margin: 25px 0;
+}
+
+.close-btn {
+    background: #6a5acd;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    cursor: pointer;
+}

@@ -32,7 +32,39 @@
   from {
     transform: rotate(0deg);
   }
+
   to {
     transform: rotate(360deg);
   }
+}
+
+.main-container {
+  background-color: rgb(245, 242, 242);
+  padding: 30px;
+}
+
+.profile-section {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.profile-creation {
+  width: 300px;
+}
+
+.main-title {
+  font-size: 32px;
+  color: black;
+}
+
+.sub-title {
+  font-size: 20px;
+  color: dimgray;
+}
+
+.events-dashboard {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
 }

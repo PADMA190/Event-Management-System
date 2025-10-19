@@ -1,0 +1,124 @@
+.profile-selector {
+    position: relative;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    min-height: 30px !important;
+}
+
+.selector-field {
+    min-height: 30px !important;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 8px 6px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+    transition: border 0.2s;
+}
+
+.selector-field:hover {
+    border-color: #007bff;
+}
+
+.chevron {
+    font-size: 12px;
+    margin-left: 8px;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 110%;
+    left: 0;
+    width: 100%;
+    max-height: 300px;
+    overflow-y: auto;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: #fff;
+    z-index: 10;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    padding: 8px 0;
+}
+
+/* Search input */
+.search-input {
+    width: 90%;
+    margin: 0 auto 8px auto;
+    display: block;
+    padding: 6px 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: border 0.2s;
+}
+
+.search-input:focus {
+    border-color: #007bff;
+}
+
+.profiles-list {
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.profile-item {
+    padding: 6px 12px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.2s;
+}
+
+.profile-item:hover {
+    background-color: #f0f8ff;
+}
+
+.profile-item.selected {
+    background-color: #007bff;
+    color: #fff;
+    font-weight: bold;
+}
+
+/* No profiles found */
+.no-profiles {
+    padding: 8px 12px;
+    color: #888;
+    font-style: italic;
+}
+
+/* Add profile section */
+.add-profile-section {
+    display: flex;
+    gap: 8px;
+    padding: 8px 12px;
+    border-top: 1px solid #eee;
+}
+
+.add-profile-section input {
+    flex: 1;
+    padding: 6px 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+.add-profile-section input:focus {
+    border-color: #007bff;
+}
+
+.add-profile-section button {
+    padding: 6px 12px;
+    background-color: #007bff;
+    border: none;
+    color: #fff;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.add-profile-section button:hover {
+    background-color: #0056b3;
+}
